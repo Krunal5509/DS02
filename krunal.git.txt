@@ -1,0 +1,33 @@
+# Hi there, I'm Krunal Nikhade 👋
+
+### 👨‍💻 Computer Engineering Student & Web Developer
+
+I am a 20-year-old **Second Year Engineering Student** driven by a passion for building functional and beautiful web applications. I'm currently focused on honing my skills to become a successful software professional.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap/Tailwind
+- **Backend:** Node.js (Learning), PHP
+- **Tools:** Git, GitHub, VS Code
+- **Education:** B.E. in Computer Engineering
+
+---
+
+### 📊 GitHub Stats
+
+![Krunal's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=radical)
+
+---
+
+### 🤝 Connect with me
+
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://linkedin.com/in/YOUR-LINKEDIN-URL)
+[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:your-email@gmail.com)
+
+---
+
+### ⚡ Fun Fact
+"I believe that every line of code is a step toward solving a real-world problem."
